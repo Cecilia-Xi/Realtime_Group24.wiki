@@ -21,10 +21,12 @@ QT Creator(optional)
 ### Run the software
 * If you have qtcreator open the .pro file in the project to build and run.
 * Compile and run in the terminal.
-  *  `qmake ~/poject_GUI/finger.pro -o ~/tmp_path/`
-  * `make --directory=~/tmp_path/`
-  * `cd tmp_path`
-  * `./finger`
+```
+$ qmake ~/poject_GUI/finger.pro -o ~/tmp_path/
+$ make --directory=~/tmp_path/
+$ cd tmp_path
+$ ./finger
+```
 
 
 
