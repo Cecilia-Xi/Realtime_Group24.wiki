@@ -1,10 +1,10 @@
 ### Hardware
                 
-1. Raspberry Pi 4
-2. AS608 Fingerprint sensor
-3. Relay
-4. Breadboard
-5. Solenoid lock
+* Raspberry Pi 4
+* AS608 Fingerprint sensor
+* Relay
+* Breadboard
+* Solenoid lock
 
 
 ### Software dependent environment
