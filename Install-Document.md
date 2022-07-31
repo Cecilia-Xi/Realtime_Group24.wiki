@@ -1,4 +1,4 @@
-#### Hardware
+### Hardware
                 
 1. Raspberry Pi 4
 2. AS608 Fingerprint sensor
@@ -7,7 +7,7 @@
 5. Solenoid lock
 
 
-#### Software dependent environment
+### Software dependent environment
 WiringPi
 * `git clone https://github.com/WiringPi/WiringPi.git`
 * Then go to the wiringpi folder`./build`
@@ -18,7 +18,7 @@ QT5
 
 QT Creator(optional)
 
-#### Run the software
+### Run the software
 * If you have qtcreator open the .pro file in the project to build and run.
 * Compile and run in the terminal.
   *  `qmake ~/poject_GUI/finger.pro -o ~/tmp_path/`
