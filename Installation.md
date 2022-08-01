@@ -30,7 +30,7 @@ $ sudo apt-get install qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools qtcreat
 
 QT Creator(optional)
 
-### Run the software
+### Software Execution
 * If you have qtcreator open the .pro file in the project to build and run.
 * Or if you have QT5 only. run with the command lines below in a terminal to Compile.
 ```
