@@ -20,7 +20,11 @@ The CppThread folder contains CppThread Interface, which is a reference cite fro
 $ git clone https://github.com/berndporr/cppThread
 ```
 QT5
-* `sudo apt-get install qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools qtcreator`
+
+```
+$ sudo apt-get install qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools qtcreator
+```
+
 
 QT Creator(optional)
 
