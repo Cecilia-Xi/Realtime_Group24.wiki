@@ -31,8 +31,8 @@ $ sudo apt-get install qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools qtcreat
 QT Creator(optional)
 
 ### Software Execution
-* If you have qtcreator open the .pro file in the project to build and run.
-* Or if you have QT5 only. run with the command lines below in a terminal to Compile.
+* If you have Qt Creator, open the .pro file in the project to build and run.
+* Or if you do not have QT Creactor. Run with the command lines below in a terminal to compile.
 ```
 $ qmake ~/poject_GUI/finger.pro -o ~/tmp_path/
 $ make --directory=~/tmp_path/
