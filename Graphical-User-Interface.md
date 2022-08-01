@@ -1,8 +1,6 @@
+
 ![scrot1](https://user-images.githubusercontent.com/54552684/182076273-514e2c36-f4f0-489b-8df3-ed02e9e1d910.png)
 
-* Calendar
-* Detect button
-* Add New Finger button
 
 
 ## Calendar
